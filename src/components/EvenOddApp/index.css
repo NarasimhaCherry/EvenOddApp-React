@@ -1,0 +1,53 @@
+/* Write your CSS here */
+.container {
+  display: flex;
+  background-color: #ffffff;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+}
+
+.card {
+  width: 60%;
+  height: 60%;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background-image: linear-gradient(#ff6e7f, #bfe9ff);
+  display: flex;
+  flex-direction: column;
+  font-family: 'roboto';
+}
+
+.head {
+  color: #000000;
+  font-family: 'Roboto';
+  font-weight: bold;
+  margin: 20px;
+  font-size: 20px;
+}
+
+.para {
+  color: #334155;
+  font-weight: 300;
+  font-family: 'Roboto';
+  font-size: 15px;
+}
+
+.btn {
+  background-color: #ffffff;
+  color: #1e293b;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.desc {
+  background-color: #1e293b;
+  font-size: 10px;
+  font-family: 'roboto';
+}
